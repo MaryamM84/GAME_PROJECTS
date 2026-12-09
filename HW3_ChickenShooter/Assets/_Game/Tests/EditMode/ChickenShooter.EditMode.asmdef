@@ -1,0 +1,12 @@
+{
+  "name": "ChickenShooter.EditMode",
+  "references": [
+    "ChickenShooter.Runtime"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

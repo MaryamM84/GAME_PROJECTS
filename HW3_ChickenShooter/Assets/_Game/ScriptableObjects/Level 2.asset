@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a0dc4750449d6c47b8476c408afe85c, type: 3}
+  m_Name: Level 2
+  m_EditorClassIdentifier: Assembly-CSharp::ChickenShooter.LevelDataSO
+  index: 2
+  sceneName: Level2
+  theme: Jupiter and Asteroid Belt
+  music: {fileID: 8300000, guid: 80f0d7fdcf54ca745a1be9a81d129313, type: 3}
+  waves:
+  - {fileID: 11400000, guid: ab843f66483d4d941a27e6304c579bcd, type: 2}
+  - {fileID: 11400000, guid: 98072f5ba27f47a4699b4a76a53b0e94, type: 2}
+  - {fileID: 11400000, guid: ced1a14d75ec78344926773bc767ec64, type: 2}
+  - {fileID: 11400000, guid: c63fd5ed6e0f35c4eb468979b9251150, type: 2}
+  - {fileID: 11400000, guid: 17a6cfaa06062964d947464be9f67c59, type: 2}
+  - {fileID: 11400000, guid: e3513f7056c0a964481c6b0816da8008, type: 2}
+  - {fileID: 11400000, guid: 71c0309b2547f28419bc1408e4311b3b, type: 2}
+  boss: {fileID: 11400000, guid: 3e8847ff6a2d55a429ddd4b01dd6cb48, type: 2}

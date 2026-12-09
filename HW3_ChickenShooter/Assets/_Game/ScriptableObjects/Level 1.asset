@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a0dc4750449d6c47b8476c408afe85c, type: 3}
+  m_Name: Level 1
+  m_EditorClassIdentifier: Assembly-CSharp::ChickenShooter.LevelDataSO
+  index: 1
+  sceneName: Level1
+  theme: Earth Orbit
+  music: {fileID: 8300000, guid: 5314547e842878e429192dd7db6dacaf, type: 3}
+  waves:
+  - {fileID: 11400000, guid: 248e33ac0ec7ad44f9856d3dc390434e, type: 2}
+  - {fileID: 11400000, guid: 20d8f278aa59dba4c89dc49c13341c10, type: 2}
+  - {fileID: 11400000, guid: 42b968c2d11c1f64aa08efba4f550adf, type: 2}
+  - {fileID: 11400000, guid: 410857d04ee665c46835aac5eddc032b, type: 2}
+  - {fileID: 11400000, guid: 3e489aafae88da94dbdd90ef98c1e62d, type: 2}
+  boss: {fileID: 11400000, guid: f39a57c85833e59459d7d7c31db3e88e, type: 2}

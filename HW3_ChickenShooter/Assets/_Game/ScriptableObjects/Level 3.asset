@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a0dc4750449d6c47b8476c408afe85c, type: 3}
+  m_Name: Level 3
+  m_EditorClassIdentifier: Assembly-CSharp::ChickenShooter.LevelDataSO
+  index: 3
+  sceneName: Level3
+  theme: Deep Galaxy
+  music: {fileID: 8300000, guid: bd6606024cd3b4c4f851e9400c0f14c8, type: 3}
+  waves:
+  - {fileID: 11400000, guid: 36cddfafb37581c4e9d0f38c295822f7, type: 2}
+  - {fileID: 11400000, guid: bcb8a561e8cd1224ca763f6946ad8b6a, type: 2}
+  - {fileID: 11400000, guid: d51faeb733a96ae45aae26e2026161c7, type: 2}
+  - {fileID: 11400000, guid: 97877c8fa8b00ae4dbd24c902829abdc, type: 2}
+  - {fileID: 11400000, guid: 673eed3441e1e3f4aa1cbe1e9fbe2380, type: 2}
+  - {fileID: 11400000, guid: ce200541202d4d24188db7ddccdcafee, type: 2}
+  - {fileID: 11400000, guid: fb183c6f2cbf6c24993970983b84ac01, type: 2}
+  - {fileID: 11400000, guid: b3639b15f12f2fb44b9eb0a31d06c666, type: 2}
+  - {fileID: 11400000, guid: 2e72a2a26af9cc846bedd0a80fda5517, type: 2}
+  - {fileID: 11400000, guid: cba447d02a8933f47bcb6a87e98daa26, type: 2}
+  boss: {fileID: 11400000, guid: c126bb7295d475e43b598462d9a440fd, type: 2}

@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7c148f852a5f1b341bf21d928bd11820, type: 3}
+  m_Name: Boss 1
+  m_EditorClassIdentifier: Assembly-CSharp::ChickenShooter.BossDataSO
+  title: Giant Chicken
+  prefab: {fileID: 4756370278485193136, guid: 85b1f2d8e1f01954db49f93caf4c9338, type: 3}
+  minion: {fileID: 8175817508097077454, guid: 0269b74e31ffa3742b600e5491de5694, type: 3}
+  style: 0
+  health: 58
+  interval: 1.72
+  speed: 1.5
+  clusterSize: 3
+  minionLimit: 3

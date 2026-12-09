@@ -1,0 +1,7 @@
+{
+  "name": "ChickenShooter.Runtime",
+  "references": [
+    "Unity.InputSystem",
+    "Unity.ugui"
+  ]
+}
